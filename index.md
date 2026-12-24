@@ -3,9 +3,9 @@
 **Last updated:** December 2026
 
 **Developer:** VertexLine
-**App name:** Soundscape Mixer
+**App name:** Dreamora
 **Package name:** com.vertexline.soundscape_mixer
-**Contact:** support@vertexline.com
+**Contact:** joinshoaib@gmail.com
 
 ---
 
